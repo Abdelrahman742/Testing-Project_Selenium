@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-15T23:04:27Z" name="Surefire suite" finished-at="2025-09-15T23:04:34Z" duration-ms="6640">
+    <groups>
+    </groups>
+    <test started-at="2025-09-15T23:04:27Z" name="Surefire test" finished-at="2025-09-15T23:04:34Z" duration-ms="6640">
+      <class name="Cart.SubcribeCase">
+        <test-method is-config="true" signature="goToDriver()[pri:0, instance:Cart.SubcribeCase@279ad2e3]" started-at="2025-09-16T02:04:27Z" name="goToDriver" finished-at="2025-09-16T02:04:29Z" duration-ms="1845" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDriver -->
+        <test-method signature="ScrollUp2_Testcase()[pri:0, instance:Cart.SubcribeCase@279ad2e3]" started-at="2025-09-16T02:04:29Z" name="ScrollUp2_Testcase" finished-at="2025-09-16T02:04:34Z" duration-ms="4541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ScrollUp2_Testcase -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:Cart.SubcribeCase@279ad2e3]" started-at="2025-09-16T02:04:34Z" name="closeDriver" finished-at="2025-09-16T02:04:34Z" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- Cart.SubcribeCase -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

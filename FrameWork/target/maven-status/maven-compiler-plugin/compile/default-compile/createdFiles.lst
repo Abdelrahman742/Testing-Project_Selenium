@@ -1,0 +1,11 @@
+Pages\Information.class
+Pages\accountCreated.class
+Pages\signUp.class
+Pages\Cart.class
+Pages\pageModel.class
+My_Framework\seleniumFramework.class
+Pages\Products.class
+com\mycompany\framework\FrameWork.class
+Pages\Testcases.class
+Pages\contactUs.class
+Pages\deletAccount.class
